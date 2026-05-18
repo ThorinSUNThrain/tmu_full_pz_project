@@ -1,0 +1,9 @@
+../Core/Src/mmc_5983ma_platform.c:42:13:platfom_read_reg	1
+../Core/Src/mmc_5983ma_platform.c:54:13:platfom_write_reg	1
+../Core/Src/mmc_5983ma_platform.c:67:6:mmc5983_hal_init	1
+../Core/Src/mmc_5983ma_platform.c:154:6:mmc5983_hal_reset	1
+../Core/Src/mmc_5983ma_platform.c:200:6:mmc5983_hal_start_measurement	1
+../Core/Src/mmc_5983ma_platform.c:228:6:mag_calc_exp_avg_spike_reject	2
+../Core/Src/mmc_5983ma_platform.c:247:6:mag_calc_mov_avg_spike_reject	2
+../Core/Src/mmc_5983ma_platform.c:259:6:mmc_5983_ma_procesing	15
+../Core/Src/mmc_5983ma_platform.c:365:6:mmc_5983_ma_calibration	5

@@ -1,0 +1,9 @@
+../Core/Src/detCtrl.c:34:6:DETeMatchShunt_Enable	8	static
+../Core/Src/detCtrl.c:40:6:DETeMatchShunt_Disable	8	static
+../Core/Src/detCtrl.c:46:6:Det_Init	8	static
+../Core/Src/detCtrl.c:52:6:Det_Enable	8	static
+../Core/Src/detCtrl.c:58:6:Det_Disable	8	static
+../Core/Src/detCtrl.c:64:6:Det_IsConnected	0	static
+../Core/Src/detCtrl.c:69:6:Det_ReInitState	0	static
+../Core/Src/detCtrl.c:74:22:Det_ExeRun	8	static
+../Core/Src/detCtrl.c:96:6:Det_Check	0	static

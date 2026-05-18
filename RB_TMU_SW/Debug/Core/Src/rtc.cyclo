@@ -1,0 +1,7 @@
+../Core/Src/rtc.c:22:6:InternalEvents_RTC_SetTimerAlarm	1
+../Core/Src/rtc.c:27:9:InternalEvents_RTC_GetTimerStepAlarm	1
+../Core/Src/rtc.c:39:6:RTC_SetTime	2
+../Core/Src/rtc.c:54:6:RTC_SetDate	2
+../Core/Src/rtc.c:32:6:RTC_Init	1
+../Core/Src/rtc.c:68:6:RTC_GetTimeDate	1
+../Core/Src/rtc.c:77:6:RTC_SetAlarm	2

@@ -1,0 +1,13 @@
+../Core/Src/indication.c:51:13:Sound_Tone	1
+../Core/Src/indication.c:63:6:Indication_SoundEnable	1
+../Core/Src/indication.c:73:6:Indication_SoundDisable	1
+../Core/Src/indication.c:87:6:Indication_Led1Enable	1
+../Core/Src/indication.c:92:6:Indication_Led1Disable	1
+../Core/Src/indication.c:97:6:Indication_Led1Toggle	1
+../Core/Src/indication.c:102:6:Indication_Led2Enable	1
+../Core/Src/indication.c:80:6:Indication_Init	1
+../Core/Src/indication.c:107:6:Indication_Led2Disable	1
+../Core/Src/indication.c:112:6:Indication_Led2Toggle	1
+../Core/Src/indication.c:117:6:Indication_SoundAlarm	1
+../Core/Src/indication.c:132:6:Indication_SoundStartUp	2
+../Core/Src/indication.c:161:6:Indication_SoundDownFall	2

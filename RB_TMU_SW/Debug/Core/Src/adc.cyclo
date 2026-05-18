@@ -1,0 +1,10 @@
+../Core/Src/adc.c:23:6:ADC_CapacitorDivEnable	1
+../Core/Src/adc.c:28:6:ADC_CapacitorDivDisable	1
+../Core/Src/adc.c:60:6:ADC_UpdateData	4
+../Core/Src/adc.c:43:6:ADC_Init	2
+../Core/Src/adc.c:83:10:ADC_GetCapacitorVoltage	1
+../Core/Src/adc.c:88:10:ADC_GetDetAvalible	1
+../Core/Src/adc.c:93:10:ADC_GetMicData	1
+../Core/Src/adc.c:98:10:ADC_GetTempSensor	1
+../Core/Src/adc.c:103:10:ADC_GetVrefint	1
+../Core/Src/adc.c:108:10:ADC_GetVBAT	1

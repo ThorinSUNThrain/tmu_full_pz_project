@@ -1,0 +1,4 @@
+../Core/Src/delay.c:18:6:delay_ms	1
+../Core/Src/delay.c:42:6:delay_us	1
+../Core/Src/delay.c:67:6:_delay_ms	1
+../Core/Src/delay.c:89:6:_delay_us	1

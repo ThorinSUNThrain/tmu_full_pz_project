@@ -1,0 +1,6 @@
+../Core/Src/lis2dw12_platform.c:69:16:lis2dw12_platform_read	24	static
+../Core/Src/lis2dw12_platform.c:47:16:lis2dw12_platform_write	24	static
+../Core/Src/lis2dw12_platform.c:100:13:lis2dw12_platform_delay	8	static
+../Core/Src/lis2dw12_platform.c:108:6:lis2dw12_platform_init	16	static
+../Core/Src/lis2dw12_platform.c:143:6:lis2dw12_platform_activity_init	32	static
+../Core/Src/lis2dw12_platform.c:181:6:lis2dw12_platform_is_activity	16	static

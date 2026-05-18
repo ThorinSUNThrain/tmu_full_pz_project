@@ -1,0 +1,4 @@
+../Core/Src/internal_events.c:17:10:InternalEvents_GetDelayCounter	1
+../Core/Src/internal_events.c:22:6:InternalEvents_ResetDelayCounter	1
+../Core/Src/internal_events.c:28:6:InternalEvents_UpdatetDelayCounter	1
+../Core/Src/internal_events.c:34:6:HAL_RTC_AlarmAEventCallback	4

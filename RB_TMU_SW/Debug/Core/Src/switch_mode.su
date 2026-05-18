@@ -1,0 +1,4 @@
+../Core/Src/switch_mode.c:15:7:SwitchMode_SetWorkModeACC	0	static
+../Core/Src/switch_mode.c:20:7:SwitchMode_SetWorkModeMAG	0	static
+../Core/Src/switch_mode.c:25:19:SwitchMode_GetWorkMode	0	static
+../Core/Src/switch_mode.c:30:7:SwitchMode_GET	40	static

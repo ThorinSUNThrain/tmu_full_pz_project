@@ -1,0 +1,8 @@
+../Core/Src/mmc_5983ma_reg.c:17:6:mmc5983_set_sensivity_factor	1
+../Core/Src/mmc_5983ma_reg.c:23:6:mmc5983_get_raw	2
+../Core/Src/mmc_5983ma_reg.c:65:6:mmc5983_get_flt	2
+../Core/Src/mmc_5983ma_reg.c:83:6:mmc5983_get_dev_id	1
+../Core/Src/mmc_5983ma_reg.c:89:6:mmc5983_send_set	1
+../Core/Src/mmc_5983ma_reg.c:111:6:mmc5983_send_reset	1
+../Core/Src/mmc_5983ma_reg.c:133:6:mmc5983_start_measurement	2
+../Core/Src/mmc_5983ma_reg.c:145:6:mmc5983_st_feature_toggle	1

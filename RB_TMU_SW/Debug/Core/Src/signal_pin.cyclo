@@ -1,0 +1,3 @@
+../Core/Src/signal_pin.c:22:6:SignalPin_Init	1
+../Core/Src/signal_pin.c:37:6:SignalPin_IRQ_Proc	1
+../Core/Src/signal_pin.c:42:6:SignalPin_IsActivated	1

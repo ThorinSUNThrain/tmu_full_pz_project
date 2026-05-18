@@ -1,0 +1,7 @@
+../Core/Src/pwr_gen.c:15:6:PwrGen_SetLimits	0	static
+../Core/Src/pwr_gen.c:21:10:PwrGen_GetMinLimit	0	static
+../Core/Src/pwr_gen.c:26:10:PwrGen_GetMaxLimit	0	static
+../Core/Src/pwr_gen.c:31:6:PwrGen_Init	16	static
+../Core/Src/pwr_gen.c:40:6:PwrGen_Enable	8	static
+../Core/Src/pwr_gen.c:49:6:PwrGen_Disable	16	static
+../Core/Src/pwr_gen.c:59:6:PwrGen_IsStarted	0	static
